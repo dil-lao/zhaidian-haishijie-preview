@@ -2,7 +2,7 @@
 
 独立、公开的手机端网页预览，可在 Android 和 iPhone 浏览器中打开，也可分享给家人查看。此站只演示顾客端界面与本地交互，不包含商家后台、服务端、真实登录、订单或支付。
 
-预览地址：<https://dil-lao.github.io/zhaidian-haishijie-preview/>
+启用 GitHub Pages 后的预览地址：<https://dil-lao.github.io/zhaidian-haishijie-preview/>
 
 ## 页面
 
