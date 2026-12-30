@@ -1,2 +1,14 @@
-# zhaidian-haishijie-preview
-Public, mobile-friendly storefront preview for 翟店海世界; visual demo only, no live orders or payments.
+# 翟店海世界客户端预览
+
+独立、公开的手机端网页预览，可在 Android 和 iPhone 浏览器中打开，也可分享给家人查看。此站只演示顾客端界面与本地交互，不包含商家后台、服务端、真实登录、订单或支付。
+
+预览地址：<https://dil-lao.github.io/zhaidian-haishijie-preview/>
+
+## 页面
+
+- 商品首页、分类与搜索
+- 多规格商品详情
+- 本地购物袋与优惠券演示
+- 订单页面占位
+
+示例商品与商品插画均随站点提供；购物袋和领取状态保存在当前浏览器中。

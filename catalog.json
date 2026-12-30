@@ -1,0 +1,47 @@
+{
+  "products": [
+    {
+      "id": "serum",
+      "name": "焕亮修护精华",
+      "category": "精华",
+      "description": "轻盈质地，帮助肌肤保持润泽与光采。",
+      "image": "images/serum.svg",
+      "variants": [
+        { "id": "serum-1", "label": "30ml", "priceCents": 29800, "stock": 18 },
+        { "id": "serum-2", "label": "50ml", "priceCents": 42800, "stock": 12 }
+      ]
+    },
+    {
+      "id": "cream",
+      "name": "柔润保湿面霜",
+      "category": "面霜",
+      "description": "细腻亲肤的日常保湿面霜，适合多种肤质。",
+      "image": "images/cream.svg",
+      "variants": [
+        { "id": "cream-1", "label": "50ml", "priceCents": 22800, "stock": 24 },
+        { "id": "cream-2", "label": "75ml", "priceCents": 31800, "stock": 10 }
+      ]
+    },
+    {
+      "id": "cleanser",
+      "name": "氨基酸洁面乳",
+      "category": "洁面",
+      "description": "温和洁净，清爽不紧绷。",
+      "image": "images/cleanser.svg",
+      "variants": [
+        { "id": "cleanser-1", "label": "120g", "priceCents": 12800, "stock": 32 }
+      ]
+    },
+    {
+      "id": "sunscreen",
+      "name": "轻透防晒乳",
+      "category": "防晒",
+      "description": "轻薄好推开，日常防晒护理。",
+      "image": "images/sunscreen.svg",
+      "variants": [
+        { "id": "sunscreen-1", "label": "40ml", "priceCents": 16800, "stock": 20 },
+        { "id": "sunscreen-2", "label": "60ml", "priceCents": 23800, "stock": 14 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0e7d8"/><stop offset="1" stop-color="#dec5a5"/></linearGradient>
+    <linearGradient id="tube" x2="1"><stop stop-color="#d5c6ac"/><stop offset=".5" stop-color="#fffdf6"/><stop offset="1" stop-color="#cdbb9c"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="472" cy="105" r="92" fill="#f9f2d8" opacity=".45"/>
+  <ellipse cx="317" cy="415" rx="116" ry="18" fill="#685d4b" opacity=".16"/>
+  <path d="M256 103q63-34 126 0l20 258q-78 39-165 0Z" fill="url(#tube)" stroke="#fff" stroke-width="5"/>
+  <rect x="290" y="71" width="58" height="42" rx="9" fill="#dfd1b8"/>
+  <rect x="292" y="358" width="55" height="48" rx="7" fill="#a99a7c"/>
+  <rect x="250" y="189" width="139" height="127" rx="5" fill="#faf7ee" opacity=".94"/>
+  <text x="319" y="220" text-anchor="middle" fill="#53604e" font-family="serif" font-size="15">翟店海世界</text>
+  <text x="319" y="251" text-anchor="middle" fill="#a37c44" font-family="serif" font-size="20">SUN CARE</text>
+  <text x="319" y="278" text-anchor="middle" fill="#817d73" font-family="sans-serif" font-size="12">LIGHT &amp; AIRY SPF</text>
+  <path d="M92 380c28-70 62-103 107-111-8 53-40 93-107 111Z" fill="#78826c" opacity=".65"/>
+</svg>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>翟店海世界 · 顾客端预览</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-static-catalog="true">
+  <main class="preview-layout">
+    <div class="preview-caption"><span class="caption-mark">翟</span><p>翟店海世界</p><h1>顾客端预览</h1><span>微信小程序 · 页面与交互演示</span></div>
+    <section class="device" aria-label="翟店海世界顾客端">
+      <div class="device-notch"></div>
+      <div class="screen">
+        <div class="status-bar"><span>9:41</span><span>◔ ◔ ▰</span></div>
+        <header class="app-header"><button id="back" class="back hidden" aria-label="返回">‹</button><strong id="screen-title">翟店海世界</strong><button id="header-action" class="header-action" aria-label="优惠券">券</button></header>
+        <div id="content" class="content"><div class="loading">正在加载精选商品…</div></div>
+        <nav class="tabbar" aria-label="主导航">
+          <button data-tab="home" class="tab active"><span>⌂</span><small>逛一逛</small></button>
+          <button data-tab="cart" class="tab"><span>▢<i id="cart-count" class="cart-count hidden"></i></span><small>购物袋</small></button>
+          <button data-tab="orders" class="tab"><span>▤</span><small>我的订单</small></button>
+        </nav>
+        <div id="toast" class="toast" role="status"></div>
+      </div>
+      <div class="device-home"></div>
+    </section>
+    <p class="preview-note">预览使用示例商品；下单、微信登录与支付需在小程序环境中配置账号后体验。</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

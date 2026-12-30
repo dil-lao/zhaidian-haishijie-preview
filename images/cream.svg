@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e5e9df"/><stop offset="1" stop-color="#bcc8b4"/></linearGradient>
+    <linearGradient id="jar" x2="1"><stop stop-color="#d8ddcc"/><stop offset=".5" stop-color="#fbfaf3"/><stop offset="1" stop-color="#c7d0bc"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="136" cy="106" r="104" fill="#fff" opacity=".18"/>
+  <ellipse cx="326" cy="394" rx="174" ry="24" fill="#485346" opacity=".16"/>
+  <rect x="188" y="193" width="276" height="171" rx="44" fill="url(#jar)" stroke="#fff" stroke-width="5"/>
+  <path d="M202 223h248" stroke="#aeb6a1" stroke-width="5" opacity=".65"/>
+  <rect x="201" y="169" width="250" height="44" rx="17" fill="#fffdf7"/>
+  <path d="M205 184h242" stroke="#dfdfd3" stroke-width="3"/>
+  <rect x="231" y="253" width="190" height="72" rx="5" fill="#f8f6ee" opacity=".92"/>
+  <text x="326" y="279" text-anchor="middle" fill="#53604e" font-family="serif" font-size="16">翟店海世界</text>
+  <text x="326" y="304" text-anchor="middle" fill="#908061" font-family="serif" font-size="17">MOISTURE CREAM</text>
+  <path d="M507 387c18-62 41-89 75-101-4 43-23 77-75 101Z" fill="#76836c" opacity=".8"/>
+</svg>
