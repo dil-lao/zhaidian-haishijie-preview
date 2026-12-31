@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>翟店海世界 · 商家后台演示</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="merchant.css">
+</head>
+<body>
+  <div class="demo-banner"><span>演示环境</span> 本页面使用虚构示例数据，不连接真实店铺、顾客或订单。</div>
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">翟</span><span>翟店海世界<small>MERCHANT PREVIEW</small></span></a>
+    <nav id="nav">
+      <button class="nav-item active" data-view="overview"><span>◫</span>经营概览</button>
+      <button class="nav-item" data-view="orders"><span>▤</span>订单备货</button>
+      <button class="nav-item" data-view="pickup"><span>⌁</span>自提核销台</button>
+      <button class="nav-item" data-view="products"><span>◇</span>商品管理</button>
+      <button class="nav-item" data-view="coupons"><span>♧</span>优惠券</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="online-dot"></span>界面演示 · 无真实数据</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><p class="eyebrow">MERCHANT CONSOLE · DEMO</p><h1 id="page-title">经营概览</h1></div>
+      <a class="store-link" href="index.html">查看顾客端 ↗</a>
+    </header>
+    <section id="view-overview" class="view"></section>
+    <section id="view-orders" class="view hidden"></section>
+    <section id="view-pickup" class="view hidden"></section>
+    <section id="view-products" class="view hidden"></section>
+    <section id="view-coupons" class="view hidden"></section>
+    <footer>翟店海世界 · 商家端演示　|　商品、订单与统计均为虚构示例，不构成真实业务记录。</footer>
+  </main>
+  <script src="merchant.js"></script>
+</body>
+</html>
